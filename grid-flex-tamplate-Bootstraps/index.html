@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>BizPro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        #services .border {
+            transition: all .3s ease;
+            border-color: rgba(255, 255, 255, .15) !important;
+        }
+
+        #services .border:hover {
+            transform: translateY(-8px);
+            border-color: var(--bs-danger) !important;
+            background-color: rgba(255, 255, 255, .03);
+        }
+
+        #services .border i,
+        #services .border h6 {
+            transition: all .3s ease;
+        }
+
+        #services .border:hover i {
+            color: var(--bs-danger) !important;
+        }
+
+        #services .border:hover h6 {
+            color: #fff !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER / NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top py-2 px-">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                <img src="../image/logo-font.png" alt="Logo" width="140">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto text-uppercase fw-semibold gap-3" style="font-size:13px;">
+
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about-section">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#team-section">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#profile-section">Skill</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#happy-clients-section">Clients</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing-section">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#latest-blog">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact-section">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="vh-100 d-flex align-items-center justify-content-center bg-black text-white position-relative">
+
+        <span class="position-absolute start-0 ms-3 fs-6 cursor-pointer">
+            &#10094;
+        </span>
+
+        <!-- Hero Content -->
+        <div class="text-center">
+            <h1 class="fw-bold mb-3">HELLO WE'RE BIZPRO</h1>
+            <p class="text-uppercase small mb-4">
+                Sub head, motto or mission subtitle
+            </p>
+            <button class="btn btn-outline-danger btn-sm px-4 py-2" , style="color: white;">
+                SEE OUR PROJECTS
+            </button>
+        </div>
+
+        <span class="position-absolute end-0 me-3 fs-6 cursor-pointer">
+            &#10095;
+        </span>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about-section" class="py-5 bg-light text-center">
+        <div class="container-lg px-3">
+
+            <h2 class="fw-bold text-dark mb-2" style="font-size:28px;">ABOUT OUR BIZPRO</h2>
+
+            <span class="d-block mx-auto my-3 bg-danger" style="width:23px; height:2px;"></span>
+
+            <p class="mx-auto mb-5 text-muted" style="max-width:720px; font-size:13px; line-height:1.8;">
+                Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                <br>
+                Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+            </p>
+
+            <div class="row g-4">
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="about-item">
+                        <div class="d-flex align-items-center justify-content-center mx-auto rounded-circle border border-danger text-dark"
+                            style="width:100px; height:100px; font-size:28px;">
+                            <i class="fa-solid fa-pen-to-square "></i>
+
+                        </div>
+
+                        <div>
+                            <h4 class="fw-bold mt-4" style=" font-size:18px;">WEB DEVELOPMENT</h4>
+                        </div>
+                        <p class="text-muted" style="font-size: 14px;">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+                        </p>
+                        <a href="#" class="btn btn-outline-danger btn-sm" style="border-radius: 0; color: black;">More
+                            Details</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="about-item">
+                        <div class="d-flex align-items-center justify-content-center mx-auto rounded-circle border border-danger text-dark"
+                            style="width:100px; height:100px; font-size:28px;">
+                            <i class="fa-solid fa-camera"></i>
+
+                        </div>
+
+                        <div>
+                            <h4 class="fw-bold mt-4" style=" font-size:18px;">PHOTOGRAPHY</h4>
+                        </div>
+                        <p class="text-muted" style="font-size: 14px;">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+                        </p>
+                        <a href="#" class="btn btn-outline-danger btn-sm" style="border-radius: 0; color: black;">More
+                            Details</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="about-item">
+                        <div class="d-flex align-items-center justify-content-center mx-auto rounded-circle border border-danger text-dark"
+                            style="width:100px; height:100px; font-size:28px;">
+                            <i class="fa-solid fa-life-ring"></i>
+
+                        </div>
+
+                        <div>
+                            <h4 class="fw-bold mt-4" style=" font-size:18px;">DIGITAL MEDIA</h4>
+                        </div>
+                        <p class="text-muted" style="font-size: 14px;">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+                        </p>
+                        <a href="#" class="btn btn-outline-danger btn-sm" style="border-radius: 0; color: black;">More
+                            Details</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="about-item">
+                        <div class="d-flex align-items-center justify-content-center mx-auto rounded-circle border border-danger text-dark"
+                            style="width:100px; height:100px; font-size:28px;">
+                            <i class="fa-solid fa-chart-line"></i>
+
+                        </div>
+
+                        <div>
+                            <h4 class="fw-bold mt-4" style=" font-size:18px;">ONLINE MARKETING</h4>
+                        </div>
+                        <p class="text-muted" style="font-size: 14px;">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+                        </p>
+                        <a href="#" class="btn btn-outline-danger btn-sm" style="border-radius: 0; color: black;">More
+                            Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-5 text-center" style="background-color:hsl(215.29deg 19.54% 17.06%);">
+        <div class="container-lg px-3">
+
+            <h2 class="fw-bold text-white mb-2 fs-4">SERVICES WE PROVIDE</h2>
+            <span class="d-block mx-auto my-3 bg-danger" style="width:23px;height:2px;"></span>
+
+            <p class="mx-auto mb-5 small text-secondary" style="max-width:720px;">
+                Lorem Ipsum is simply dummy text of the printing and typesetting industry.<br>
+                Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+            </p>
+
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="border p-5 h-100">
+                        <i class="fas fa-paint-brush fs-2 mb-3 text-secondary"></i>
+                        <h6 class="fw-normal text-secondary mb-0">Web Design</h6>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="border p-5 h-100">
+                        <i class="fas fa-camera fs-2 mb-3 text-secondary"></i>
+                        <h6 class="fw-normal text-secondary mb-0">Photography</h6>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="border p-5 h-100">
+                        <i class="fas fa-code fs-2 mb-3 text-secondary"></i>
+                        <h6 class="fw-normal text-secondary mb-0">Web Development</h6>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="border p-5 h-100">
+                        <i class="fas fa-chart-line fs-2 mb-3 text-secondary"></i>
+                        <h6 class="fw-normal text-secondary mb-0">Online Marketing</h6>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="border p-5 h-100">
+                        <i class="fas fa-photo-video fs-2 mb-3 text-secondary"></i>
+                        <h6 class="fw-normal text-secondary mb-0">Digital Media</h6>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="border p-5 h-100">
+                        <i class="fas fa-anchor fs-2 mb-3 text-secondary"></i>
+                        <h6 class="fw-normal text-secondary mb-0">Support</h6>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="py-5 bg-white text-dark">
+            <div class="container text-center">
+
+                <h2 class="fw-bold text-uppercase mb-2" style="letter-spacing:1px;">Our Awesome Projects </h2>
+
+                <div class="mx-auto bg-danger mb-4" style="width:30px;height:3px;"></div>
+
+                <p class="mx-auto mb-5 text-secondary small" style="max-width:760px; line-height:1.7;">
+                    Lorem Ipsum is simply dummy text of the printing and typesetting industry.Lorem Ipsum has been the
+                    industry's <br> standard dummy text ever since the 1500s,when an unknown printer took a galley of
+                    type.
+                </p>
+
+                <ul class="nav justify-content-center gap-4 mb-5">
+                    <li class="nav-item">
+                        <a class="nav-link active text-danger fw-semibold p-0 border-bottom border-danger border-2"
+                            href="#">All</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold p-0" href="#">Web Design</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold p-0" href="#">Photography</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold p-0" href="#">Web Development</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold p-0" href="#">Online Marketing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold p-0" href="#">Digital Media</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold p-0" href="#">Support</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <!-- Gallery -->
+            <div class="container-fluid px-lg-5">
+                <div class="row g-4 px-lg-5">
+
+                    <div class="col-lg-4 col-md-6">
+                        <img src="https://picsum.photos/400/300?random=1" class="img-fluid w-100" alt="">
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <img src="https://picsum.photos/400/300?random=2" class="img-fluid w-100" alt="">
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <img src="https://picsum.photos/400/300?random=3" class="img-fluid w-100" alt="">
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <img src="https://picsum.photos/400/300?random=4" class="img-fluid w-100" alt="">
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <img src="https://picsum.photos/400/300?random=5" class="img-fluid w-100" alt="">
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <img src="https://picsum.photos/400/300?random=6" class="img-fluid w-100" alt="">
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <img src="https://picsum.photos/400/300?random=7" class="img-fluid w-100" alt="">
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <img src="https://picsum.photos/400/300?random=8" class="img-fluid w-100" alt="">
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <img src="https://picsum.photos/400/300?random=9" class="img-fluid w-100" alt="">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="d-flex align-items-center justify-content-center text-center" style="
+    height:340px;
+    background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzE3wIF0X1soitXQ_P_j_o0DgZr6OCVrCFqA&s');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+  ">
+        <div class="w-100 h-100 d-flex align-items-center justify-content-center" style="background:rgba(0,0,0,0.65);">
+            <div>
+                <h2 class="text-white fw-semibold mb-4" style="letter-spacing:1px; font-size:26px;">
+                    WE CREATE CREATIVE <span class="text-danger fw-bold">&</span> BEST UNIQUE DESIGN
+                </h2>
+
+                <a href="#" class="btn btn-outline-danger text-white px-4 py-2"
+                    style="font-size:13px; letter-spacing:1px;">
+                    LET'S WORK TOGETHER
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TEAM ================= -->
+    <section class="py-5 bg-white">
+        <div class="container text-center">
+
+            <!-- Title -->
+            <h2 class="fw-bold text-dark mb-2" style="letter-spacing:1px; font-size:28px;">
+                MEET OUR TEAM
+            </h2>
+
+            <!-- Divider -->
+            <div class="mx-auto bg-danger mb-4" style="width:24px;height:2px;"></div>
+            <p class="mx-auto text-secondary mb-5" style="max-width:720px; font-size:13px; line-height:1.8;">
+                Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                Lorem Ipsum has been the industry's <br>standard dummy text ever since the 1500s, when an unknown
+                printer took a galley of type.</p>
+        </div>
+
+        <!-- Team Grid -->
+        <div class="container-fluid px-lg-5">
+            <div class="row g-4 px-lg-5">
+
+                <div class="col-lg-4 col-md-6">
+                    <img src="../image/women1.png" class="img-fluid w-100" alt="Team Member">
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <img src="../image/women2.png" class="img-fluid w-100" alt="Team Member">
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <img src="../image/women3.png" class="img-fluid w-100" alt="Team Member">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= PROFILE SECTION ================= -->
+    <section style="background:#1f2733;">
+        <div class="container-xl">
+
+            <div class="row align-items-center text-white py-5">
+
+                <!-- Image Column -->
+                <div class="col-lg-6 d-flex justify-content-center mb-4 mb-lg-0">
+                    <img src="../image/Man-GrayCoat.png" class="img-fluid" style="max-height:420px;" alt="">
+                </div>
+
+                <!-- Skills Column -->
+                <div class="col-lg-6">
+
+                    <div class="d-flex flex-column gap-3">
+
+                        <div>
+                            <div class="d-flex justify-content-between small fw-semibold mb-1">
+                                <span>Web Development</span>
+                                <span>89%</span>
+                            </div>
+                            <div class="bg-white" style="height:12px;">
+                                <div class="h-100 bg-danger" style="width:89%;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="d-flex justify-content-between small fw-semibold mb-1">
+                                <span>Online Marketing</span>
+                                <span>58%</span>
+                            </div>
+                            <div class="bg-white" style="height:12px;">
+                                <div class="h-100 bg-danger" style="width:58%;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="d-flex justify-content-between small fw-semibold mb-1">
+                                <span>Digital Media</span>
+                                <span>49%</span>
+                            </div>
+                            <div class="bg-white" style="height:12px;">
+                                <div class="h-100 bg-danger" style="width:49%;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="d-flex justify-content-between small fw-semibold mb-1">
+                                <span>Photography</span>
+                                <span>76%</span>
+                            </div>
+                            <div class="bg-white" style="height:12px;">
+                                <div class="h-100 bg-danger" style="width:76%;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="d-flex justify-content-between small fw-semibold mb-1">
+                                <span>Creative Design</span>
+                                <span>64%</span>
+                            </div>
+                            <div class="bg-white" style="height:12px;">
+                                <div class="h-100 bg-danger" style="width:64%;"></div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= HAPPY CLIENTS ================= -->
+    <section class="py-5 text-center bg-white">
+        <h2 class="fw-bold mb-2">OUR HAPPY CLIENTS</h2>
+        <div class="mx-auto bg-danger mb-3" style="width:20px;height:2px;"></div>
+
+        <p class="text-secondary small mx-auto mb-4" style="max-width:900px;">
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+        </p>
+
+        <img src="../image/our-happy-client.png" class="rounded mb-3" width="120">
+
+        <p class="small text-secondary mx-auto mb-2" style="max-width:850px; line-height:1.8;">
+            Our successful construction approach is based on aggressive subcontractor
+            administration...
+        </p>
+
+        <p class="fw-semibold">- Spryte Loriano -</p>
+
+        <div class="d-flex justify-content-center gap-2 mt-4">
+            <span class="rounded-circle bg-secondary" style="width:8px;height:8px;"></span>
+            <span class="rounded-circle bg-secondary opacity-50" style="width:8px;height:8px;"></span>
+            <span class="rounded-circle bg-secondary opacity-50" style="width:8px;height:8px;"></span>
+        </div>
+    </section>
+
+    <!-- ================= PRICING ================= -->
+    <section class="py-5" style="background:#f5f5f5;">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-md-4">
+                    <div class="border bg-white text-center">
+                        <div class="p-3">
+                            <h5 class="fw-bold">BASIC</h5>
+                            <p class="small text-muted">The best to start</p>
+                        </div>
+                        <div class="text-white fw-bold py-3" style="background:#d99a3c;">
+                            $9.99 <small>/monthly</small>
+                        </div>
+                        <ul class="list-unstyled small my-3">
+                            <li>3,600 Keywords</li>
+                            <li>50 Social Accounts</li>
+                            <li>25 Analytics Campaigns</li>
+                            <li>45 Email Accounts</li>
+                            <li>24/7 Support</li>
+                        </ul>
+                        <button class="btn btn-danger btn-sm mb-3">BUY IT NOW</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="border bg-white text-center">
+                        <div class="p-3">
+                            <h5 class="fw-bold">ADVANCED</h5>
+                            <p class="small text-muted">The best to start</p>
+                        </div>
+                        <div class="text-white fw-bold py-3" style="background:#3b4f94;">
+                            $39.99 <small>/monthly</small>
+                        </div>
+                        <ul class="list-unstyled small my-3">
+                            <li>3,600 Keywords</li>
+                            <li>50 Social Accounts</li>
+                            <li>25 Analytics Campaigns</li>
+                            <li>45 Email Accounts</li>
+                            <li>24/7 Support</li>
+                        </ul>
+                        <button class="btn btn-danger btn-sm mb-3">BUY IT NOW</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="border bg-white text-center">
+                        <div class="p-3">
+                            <h5 class="fw-bold">PREMIUM</h5>
+                            <p class="small text-muted">The best to start</p>
+                        </div>
+                        <div class="text-white fw-bold py-3" style="background:#1a9a84;">
+                            $59.99 <small>/monthly</small>
+                        </div>
+                        <ul class="list-unstyled small my-3">
+                            <li>3,600 Keywords</li>
+                            <li>50 Social Accounts</li>
+                            <li>25 Analytics Campaigns</li>
+                            <li>45 Email Accounts</li>
+                            <li>24/7 Support</li>
+                        </ul>
+                        <button class="btn btn-danger btn-sm mb-3">BUY IT NOW</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= BLOG ================= -->
+    <section class="container py-5">
+        <div class="text-center mb-4">
+            <h2 class="fw-bold">OUR LATEST BLOG</h2>
+            <div class="mx-auto bg-danger my-2" style="width:24px;height:3px;"></div>
+            <p class="small text-secondary mx-auto" style="max-width:700px;">
+                Lorem Ipsum is simply dummy text...
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <img src="../image/Women-Computer.png" class="img-fluid mb-2">
+                <h6>Playback: Akufo-Addo speaks</h6>
+                <p class="small text-muted">Posted by <span class="text-danger">admin</span></p>
+                <p class="small">Lorem ipsum... <a href="#" class="text-dark fw-semibold">Read More</a></p>
+            </div>
+
+            <div class="col-md-4">
+                <img src="../image/group-work.png" class="img-fluid mb-2">
+                <h6>Playback: Akufo-Addo speaks</h6>
+                <p class="small text-muted">Posted by <span class="text-danger">admin</span></p>
+                <p class="small">Lorem ipsum... <a href="#" class="text-dark fw-semibold">Read More</a></p>
+            </div>
+
+            <div class="col-md-4">
+                <img src="../image/men2-book.png" class="img-fluid mb-2">
+                <h6>Playback: Akufo-Addo speaks</h6>
+                <p class="small text-muted">Posted by <span class="text-danger">admin</span></p>
+                <p class="small">Lorem ipsum... <a href="#" class="text-dark fw-semibold">Read More</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= LOGOS ================= -->
+    <div class="text-center py-5 bg-light">
+        <img src="../image/THE-FIVE-LOGOs.png" class="img-fluid" style="max-width:1050px;">
+    </div>
+
+    <section class="py-5">
+        <div class="container" style="max-width:850px;">
+
+            <!-- TOP GRID -->
+            <div class="row g-4 mb-5">
+
+                <!-- CONTACT INFO -->
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-3" style="font-size:20px;">CONTACT INFO</h2>
+
+                    <p class="text-muted small lh-lg">
+                        There are many variations of passages of Lorem Ipsum available, but the majority have
+                        suffered alteration in some form, by injected humour, or randomised words which don't
+                        look even slightly believable. If you are going to use a pass of Lorem Ipsum, you need
+                        to be sure there isn't anything embarrassing hidden in the middle of text.
+                    </p>
+
+                    <p class="text-muted small lh-lg">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                        incididunt ut labore et dolore magna aliqua.
+                    </p>
+
+                    <!-- DETAILS -->
+                    <div class="mt-4">
+
+                        <!-- ADDRESS -->
+                        <div class="d-flex align-items-start mb-3">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center me-3"
+                                style="width:34px;height:34px;background:#e63946;color:#fff;">
+                                📍
+                            </div>
+                            <div>
+                                <h6 class="mb-1" style="font-size:13px;">ADDRESS</h6>
+                                <p class="small text-muted mb-0">
+                                    Freedom Way, Jersey City, NJ 07305, USA
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- PHONE -->
+                        <div class="d-flex align-items-start mb-3">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center me-3"
+                                style="width:34px;height:34px;background:#e63946;color:#fff;">
+                                📞
+                            </div>
+                            <div>
+                                <h6 class="mb-1" style="font-size:13px;">PHONE</h6>
+                                <p class="small text-muted mb-0">+88 01911854378</p>
+                            </div>
+                        </div>
+
+                        <!-- EMAIL -->
+                        <div class="d-flex align-items-start">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center me-3"
+                                style="width:34px;height:34px;background:#e63946;color:#fff;">
+                                ✉️
+                            </div>
+                            <div>
+                                <h6 class="mb-1" style="font-size:13px;">EMAIL</h6>
+                                <p class="small text-muted mb-0">bookpicker@gmail.com</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- MAP -->
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-3" style="font-size:20px;">OUR LOCATION</h2>
+
+                    <div class="border" style="height:260px;">
+                        <iframe src="https://maps.google.com/maps?q=Jersey%20City&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                            class="w-100 h-100 border-0" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- FORM -->
+            <div class="mb-5">
+                <h2 class="fw-bold mb-3" style="font-size:20px;">SEND MESSAGE</h2>
+
+                <form class="mt-4">
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-lg-4">
+                            <input type="text" class="form-control form-control-sm" placeholder="First Name*">
+                        </div>
+                        <div class="col-lg-4">
+                            <input type="text" class="form-control form-control-sm" placeholder="Last Name*">
+                        </div>
+                        <div class="col-lg-4">
+                            <input type="email" class="form-control form-control-sm" placeholder="Your Email*">
+                        </div>
+                    </div>
+
+                    <input type="text" class="form-control form-control-sm mb-3" placeholder="Subject">
+
+                    <textarea class="form-control form-control-sm mb-4" placeholder="Write Message"
+                        style="height:130px;resize:none;"></textarea>
+
+                    <button class="btn btn-sm text-white px-4" style="background:#e63946;">
+                        SEND MESSAGE
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+
+    <footer class="text-center text-white py-5" style="background:linear-gradient(to bottom,#1c1c1c,#111);">
+
+        <div class="container">
+
+            <!-- Logo -->
+            <div class="mb-4" style="font-size:42px;font-family:'Brush Script MT',cursive;color:#e63946;">
+                BizPro
+            </div>
+
+            <!-- Social Icons -->
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+
+                <!-- ICON TEMPLATE -->
+                <!-- FACEBOOK -->
+                <a href="#" class="rounded-circle d-flex align-items-center justify-content-center"
+                    style="width:44px;height:44px;border:1.5px solid #3b5998;color:#3b5998;transition:0.3s;"
+                    onmouseover="this.style.transform='scale(1.15)'" onmouseout="this.style.transform='scale(1)'">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <!-- TWITTER -->
+                <a href="#" class="rounded-circle d-flex align-items-center justify-content-center"
+                    style="width:44px;height:44px;border:1.5px solid #1da1f2;color:#1da1f2;transition:0.3s;"
+                    onmouseover="this.style.transform='scale(1.15)'" onmouseout="this.style.transform='scale(1)'">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+
+                <!-- PINTEREST -->
+                <a href="#" class="rounded-circle d-flex align-items-center justify-content-center"
+                    style="width:44px;height:44px;border:1.5px solid #bd081c;color:#bd081c;transition:0.3s;"
+                    onmouseover="this.style.transform='scale(1.15)'" onmouseout="this.style.transform='scale(1)'">
+                    <i class="fa-brands fa-pinterest"></i>
+                </a>
+
+                <!-- LINKEDIN -->
+                <a href="#" class="rounded-circle d-flex align-items-center justify-content-center"
+                    style="width:44px;height:44px;border:1.5px solid #0077b5;color:#0077b5;transition:0.3s;"
+                    onmouseover="this.style.transform='scale(1.15)'" onmouseout="this.style.transform='scale(1)'">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <!-- SKYPE -->
+                <a href="#" class="rounded-circle d-flex align-items-center justify-content-center"
+                    style="width:44px;height:44px;border:1.5px solid #00aff0;color:#00aff0;transition:0.3s;"
+                    onmouseover="this.style.transform='scale(1.15)'" onmouseout="this.style.transform='scale(1)'">
+                    <i class="fa-brands fa-skype"></i>
+                </a>
+
+                <!-- FLICKR -->
+                <a href="#" class="rounded-circle d-flex align-items-center justify-content-center"
+                    style="width:44px;height:44px;border:1.5px solid #ff0084;color:#ff0084;transition:0.3s;"
+                    onmouseover="this.style.transform='scale(1.15)'" onmouseout="this.style.transform='scale(1)'">
+                    <i class="fa-brands fa-flickr"></i>
+                </a>
+
+                <!-- DRIBBBLE -->
+                <a href="#" class="rounded-circle d-flex align-items-center justify-content-center"
+                    style="width:44px;height:44px;border:1.5px solid #ea4c89;color:#ea4c89;transition:0.3s;"
+                    onmouseover="this.style.transform='scale(1.15)'" onmouseout="this.style.transform='scale(1)'">
+                    <i class="fa-brands fa-dribbble"></i>
+                </a>
+
+                <!-- RSS -->
+                <a href="#" class="rounded-circle d-flex align-items-center justify-content-center"
+                    style="width:44px;height:44px;border:1.5px solid #f26522;color:#f26522;transition:0.3s;"
+                    onmouseover="this.style.transform='scale(1.15)'" onmouseout="this.style.transform='scale(1)'">
+                    <i class="fa-solid fa-rss"></i>
+                </a>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
